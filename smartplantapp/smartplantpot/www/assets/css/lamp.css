@@ -1,0 +1,353 @@
+html {
+    font-family: Arial, Helvetica, sans-serif; 
+    display: inline-block; 
+    text-align: center;
+  }
+  
+  h1 {
+    font-size: 1.8rem; 
+    color: white;
+  }
+  
+  p { 
+    font-size: 1.4rem;
+  }
+  
+  .topnav { 
+    overflow: hidden; 
+    background-color: #0A1128;
+  }
+  
+  body {  
+    margin: 0;
+  }
+  
+  .app { 
+    padding: 5%;
+  }
+  ul {
+    list-style-type: none;
+    margin: 0;
+  padding: 0;
+  }
+#logosvg{
+  width: 70%;
+  fill: rgb(255, 0, 0);
+  stroke-width:10px;
+  stroke:black;
+
+}
+
+  
+  .card-grid { 
+    max-width: 800px; 
+    margin: 0 auto; 
+    display: grid; 
+    grid-gap: 2rem; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+  
+  .card { 
+    background-color: white; 
+    box-shadow: 2px 2px 12px 1px rgba(140,140,140,.5);
+    padding-bottom: 20px;
+  }
+  
+  .card-title { 
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #034078
+  }
+  
+  input[type=submit] {
+    border: none;
+    color: #FEFCFB;
+    background-color: #034078;
+    padding: 15px 15px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    width: 100px;
+    margin-right: 10px;
+    border-radius: 4px;
+    transition-duration: 0.4s;
+    }
+  
+  input[type=submit]:hover {
+    background-color: #1282A2;
+  }
+  
+  input[type=text], input[type=number], select {
+    width: 50%;
+    padding: 12px 20px;
+    margin: 5px;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  
+  label {
+    font-size: 1.2rem; 
+  }
+  .value{
+    font-size: 1.2rem;
+    color: #1282A2;  
+  }
+  .state {
+    font-size: 1.2rem;
+    color: #1282A2;
+  }
+  button {
+    border: none;
+    color: #FEFCFB;
+    padding: 15px 32px;
+    text-align: center;
+    font-size: 16px;
+    width: 100px;
+    border-radius: 4px;
+    transition-duration: 0.4s;
+  }
+.otherbuttons{
+    border: none;
+    background-color: #034078;
+    color: #FEFCFB;
+    padding: 15px;
+    padding-bottom: 15px;
+    text-align: center;
+    font-size: 16px;
+    width: 120px;
+    border-radius: 4px;
+    transition-duration: 0.4s;
+}
+.otherbuttons:hover{
+  background-color: #0254a1;
+}
+  .button-on {
+    background-color: #034078;
+    border: none;
+    color: #FEFCFB;
+    padding: 15px 32px;
+    text-align: center;
+    font-size: 16px;
+    width: 100px;
+    border-radius: 4px;
+    transition-duration: 0.4s;
+  }
+
+  /* .button-on:hover {
+    background-color: #1282A2;
+  } */
+  .button-on:disabled {
+    background-color: #c1e1fe;
+  }
+  .button-off:disabled {
+    background-color: #e4e4e4;
+  }
+  .button-off {
+    background-color: #000000;
+    border: none;
+    color: #FEFCFB;
+    padding: 15px 32px;
+    text-align: center;
+    font-size: 16px;
+    width: 100px;
+    border-radius: 4px;
+    transition-duration: 0.4s;
+  }
+  /* .button-off:hover {
+    background-color: #252524;
+  }  */
+
+  /** slider **/
+  .slider {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 15px;
+    border-radius: 5px;  
+    background: #d3d3d3;
+    outline: none;
+    opacity: 0.7;
+    -webkit-transition: .2s;
+    transition: opacity .2s;
+  }
+  
+  .slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%; 
+    background: #04AA6D;
+    cursor: pointer;
+  }
+  
+  .slider::-moz-range-thumb {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: #04AA6D;
+    cursor: pointer;
+  }
+
+
+  /* The switch - the box around the slider */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The slider */
+.slidersw {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+.slidersw:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked + .slidersw {
+  background-color: #2196F3;
+}
+
+input:focus + .slidersw {
+  box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slidersw:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+/* Rounded sliders */
+.slidersw.round {
+  border-radius: 34px;
+}
+
+.slidersw.round:before {
+  border-radius: 50%;
+}
+
+.range_container {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  margin: 3% auto;
+}
+
+.sliders_control {
+  position: relative;
+  min-height: 30px;
+}
+
+.form_control {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  font-size: 24px;
+  color: #635a5a;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  pointer-events: all;
+  
+  width: 15px;
+  height: 15px;
+  background-color: #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #C6C6C6;
+  cursor: pointer;
+}
+
+input[type=range]::-moz-range-thumb {
+  -webkit-appearance: none;
+  
+  pointer-events: all;
+  width: 15px;
+  height: 15px;
+  background-color: #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #C6C6C6;
+  cursor: pointer;  
+}
+
+input[type=range]::-webkit-slider-thumb:hover {
+  background: #f7f7f7;
+}
+
+input[type=range]::-webkit-slider-thumb:active {
+  box-shadow: inset 0 0 3px #387bbe, 0 0 9px #387bbe;
+  -webkit-box-shadow: inset 0 0 3px #387bbe, 0 0 9px #387bbe;
+}
+
+input[type="number"] {
+  color: #8a8383;
+  width: 100px;
+  height: 30px;
+  font-size: 20px;
+  border: none;
+}
+
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button {  
+   opacity: 1;
+   width:10%;
+}
+
+input[type="range"] {
+  -webkit-appearance: none; 
+  appearance: none;
+  transform: translate(-50%, -50%);
+  height: 15px;
+  border-radius: 15px;
+  width: 100%;
+  position: absolute;
+  background-color: #C6C6C6;
+  pointer-events: none;
+}
+
+#fromSlider {
+  height: 0;
+  z-index: 1;
+}
+.wateringbutton{
+  color: white;
+    background-color: blue;
+    /* width: max-content; */
+    /* float: left; */
+    /* clear: left; */
+    display: block;
+    /* display: block; */
+    transform: translateX(+24%);
+    width: max-content;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}

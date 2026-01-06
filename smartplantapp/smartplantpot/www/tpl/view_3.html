@@ -1,0 +1,47 @@
+<h1>Water</h1>
+<div class="content">
+    <div class="card-grid">
+        <div class="card">
+            <h2>Target soil moisture</h2>
+            <!-- <div class="slidecontainer">
+                <input type="range" min="15" max="95" value="50" class="slider" id="myRange">
+                <input type="text" class="sliderValue" data-index="0" value="15" />
+                <input type="text" class="sliderValue" data-index="1" value="95" />
+            </div> -->
+            
+            <div class="range_container">
+                <div class="sliders_control">
+                    <input id="fromSlider" type="range" value="10" min="0" max="100"/>
+                    <input id="toSlider" type="range" value="40" min="0" max="100"/>
+                </div>
+                <div class="form_control">
+                    <div class="form_control_container">
+                        <div class="form_control_container__time">Min</div>
+                        <input class="form_control_container__time__input" type="number" id="fromInput" value="10" min="0" max="100" />
+                    </div>
+                    <div class="form_control_container">
+                        <div class="form_control_container__time">Max</div>
+                        <input class="form_control_container__time__input" type="number" id="toInput" value="40" min="0" max="100" />
+                    </div>
+                </div>
+            </div>
+            
+
+            <P id="toohighval" style="display: none;">Values must not exceed 100.</P>
+            <P id="toolowval" style="display: none;">Values must be above 0.</P>
+
+            <h2>Auto water</h2>
+            <label class="switch">
+                <input type="checkbox" id="myCheck">
+                <span class="slidersw round"></span>
+            </label>
+
+            <button class="wateringbutton" type="button" name="submitthresholds" id="submitthresholds">Save watering preferences</button>
+
+            <p id="savedthresholds" style="display: none;">Settings successfully saved</p>
+            
+            
+        </div>
+              
+    </div>
+</div>

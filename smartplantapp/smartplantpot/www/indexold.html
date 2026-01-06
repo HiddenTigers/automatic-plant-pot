@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ESP32 WebSocket Example</title>
+</head>
+
+<body>
+    <h1>WebSocket Communication</h1>
+    <div id="output"></div>
+
+    <script>
+        document.addEventListener("deviceready", onDeviceReady, false);
+
+        function onDeviceReady() {
+            var socket = new WebSocket('ws://192.168.6.60:8080');
+
+            socket.onopen = function (event) {
+                writeToOutput('WebSocket connection opened');
+            };
+
+            socket.onmessage = function (event) {
+                writeToOutput('WebSocket message received: ' + event.data);
+                // Handle the received data
+            };
+
+            socket.onclose = function (event) {
+                writeToOutput('WebSocket connection closed');
+            };
+
+            socket.onerror = function (event) {
+                writeToOutput('WebSocket error');
+            };
+
+            function writeToOutput(message) {
+                var outputDiv = document.getElementById('output');
+                outputDiv.innerHTML += '<p>' + message + '</p>';
+            }
+
+            // You can send data to the server using socket.send()
+        }
+    </script>
+</body>
+
+</html>
